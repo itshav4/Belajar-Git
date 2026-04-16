@@ -1,1 +1,1 @@
-"Ini adalah fitur edit" 
+"Ini adalah fitur" 
